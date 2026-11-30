@@ -1,7 +1,7 @@
-# CAS.ai Updated Nov 27, 2026
+# CAS.ai Updated Nov 30, 2026
 OwnerDomain=cas.ai
 cas.ai, 922e6092, DIRECT
-#=== GoogleAds Nov 26, 2026
+#=== GoogleAds Nov 30, 2026
 google.com, pub-1022958838828668, DIRECT, f08c47fec0942fa0
 google.com, pub-1666359843582959, DIRECT, f08c47fec0942fa0
 google.com, pub-2418115348772836, DIRECT, f08c47fec0942fa0
@@ -11,6 +11,7 @@ google.com, pub-6381641852239131, DIRECT, f08c47fec0942fa0
 google.com, pub-6480664593997158, DIRECT, f08c47fec0942fa0
 google.com, pub-7022579750037037, DIRECT, f08c47fec0942fa0
 google.com, pub-8858162097015410, DIRECT, f08c47fec0942fa0
+google.com, pub-9041187040625593, DIRECT, f08c47fec0942fa0
 #=== AudienceNetwork
 facebook.com, 1210467953459280, DIRECT, c3e20eee3f780d68
 facebook.com, 805069172997110, DIRECT, c3e20eee3f780d68
