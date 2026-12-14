@@ -1,5 +1,5 @@
-#=== AWG Nov 26, 2026
-awg.la, CAS.IA-01, DIRECT
+#=== AWG Dec 14, 2026
+awg.la, cas_ai-01, DIRECT
 adform.com, 1889, RESELLER
 adyoulike.com, 83d15ef72d387a1e60e5a1399a2b0c03, RESELLER
 beachfront.com, 15306, RESELLER, e2541279e8e2ca4d
@@ -28,5 +28,6 @@ smartadserver.com, 3050, RESELLER
 smartadserver.com, 5848, RESELLER, 060d053dcf45cbf3
 smartadserver.com, 5848-OB, RESELLER, 060d053dcf45cbf3
 triplelift.com, 8743, RESELLER, 6c33edb13117fd86
+trustedstack.com, TSM1T45HX, RESELLER
 video.unrulymedia.com, 724823153, RESELLER
 xandr.com, 4009, RESELLER, f5ab79cb980f11d1

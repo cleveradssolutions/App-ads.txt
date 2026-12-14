@@ -1,4 +1,4 @@
-#=== LiftoffMonetize Nov 26, 2026
+#=== LiftoffMonetize Dec 14, 2026
 vungle.com, 5730c2af2270cba25f000066, DIRECT, c107d686becd2d77
 vungle.com, 5c657afed9e6e60012bab5d9, DIRECT, c107d686becd2d77
 vungle.com, 6a50bc25f28c146c135c2aa5, DIRECT, c107d686becd2d77
@@ -83,6 +83,9 @@ equativ.com, 4762, RESELLER, 060d053dcf45cbf3
 equativ.com, 5026, RESELLER, 060d053dcf45cbf3
 eskimi.com, 2020001211, RESELLER
 freewheel.tv, 534608-r-523319, RESELLER
+freewheel.tv, 548888-r-523319, RESELLER, 74e8e47458f74754
+freewheel.tv, 548888-r-524565, RESELLER, 74e8e47458f74754
+freewheel.tv, sg1332502, RESELLER, 74e8e47458f74754
 fromthetop.io, 65536, RESELLER
 gitberry.com, 405100012, RESELLER
 hyperaudience.com, 312, RESELLER
@@ -107,6 +110,7 @@ inmobi.com, 5d2c913a0c5f4142acc7412723ee15d7, RESELLER, 83e75a7ae333ca9d
 inmobi.com, 867c89bb53994aaeb9dae3ce75b03e78, RESELLER, 83e75a7ae333ca9d
 inmobi.com, ec6f6ceb8bb1440ba5455644ec96c275, RESELLER, 83e75a7ae333ca9d
 kargo.com, 9101, RESELLER, 98ccdd9948ed08da
+kargo.com, 9186, RESELLER, 98ccdd9948ed08da
 kidoz.net, 15127, RESELLER, a109366414b7335e
 lijit.com, 273050, RESELLER, fafdf38b16bf6b2b
 lijit.com, 400766, RESELLER, fafdf38b16bf6b2b
@@ -128,6 +132,7 @@ loopme.com, 11362, RESELLER, 6c8d5f95897a5a3b
 loopme.com, 11414, RESELLER, 6c8d5f95897a5a3b
 loopme.com, 5679, RESELLER, 6c8d5f95897a5a3b
 loopme.com, 9718, RESELLER, 6c8d5f95897a5a3b
+media.net, 8CAOK5V3Y, RESELLER, 818f58666cabc936
 media.net, 8CU12AQ1Y, RESELLER
 media.net, 8CU76268D, RESELLER
 media.net, 8CU9B72O6, RESELLER
@@ -157,6 +162,7 @@ openx.com, 561436793, RESELLER, 6a698e2ec38604c6
 openx.com, 561446248, RESELLER, 6a698e2ec38604c6
 openx.com, 561470659, RESELLER, 6a698e2ec38604c6
 openx.com, 562174952, RESELLER, 6a698e2ec38604c6
+openx.com, 564972066, RESELLER, 6a698e2ec38604c6
 opera.com, pub4366595624320, RESELLER, 55a0c5fd61378de3
 opera.com, pub5925993551616, RESELLER, 55a0c5fd61378de3
 opera.com, pub6148735850944, RESELLER, 55a0c5fd61378de3
@@ -329,7 +335,9 @@ themediagrid.com, 1283WV, RESELLER, 35d5010d7789b49d
 themediagrid.com, A8X5S7, RESELLER, 35d5010d7789b49d
 themediagrid.com, NC7LXT, RESELLER, 35d5010d7789b49d
 themediagrid.com, SWH94X, RESELLER, 35d5010d7789b49d
+themediagrid.com, WS2D8N, RESELLER, 9fac4a4a87c2a44f
 thunder-monetize.com, 2297825074, RESELLER
+thunder-monetize.com, 8888198173, RESELLER
 toponad.com, 16513d1e193a2a, RESELLER, 1d49fe424a1a456d
 tpmn.io, 532, RESELLER
 tradplusad.com, cc37417e7e7108a3, RESELLER
@@ -337,6 +345,7 @@ triplelift.com, 10223, RESELLER, 6c33edb13117fd86
 triplelift.com, 11656, RESELLER, 6c33edb13117fd86
 triplelift.com, 12908, RESELLER, 6c33edb13117fd86
 triplelift.com, 13043, RESELLER, 6c33edb13117fd86
+triplelift.com, 14740, RESELLER, 6c33edb13117fd86
 triplelift.com, 14826, RESELLER, 6c33edb13117fd86
 trustedstack.com, TSCLS3659, RESELLER
 trustedstack.com, TSTKQ5827, RESELLER

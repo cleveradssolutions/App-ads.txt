@@ -1,0 +1,5 @@
+#=== Amcom Dec 14, 2026
+weamcom.com, e46de7e1bcaaced9a54f1e9d0d2f800d39218, DIRECT
+adagio.io, 1896, RESELLER
+admatic.de, ade-pub-6729785925, RESELLER
+smilewanted.com, 6001, RESELLER

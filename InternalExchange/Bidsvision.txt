@@ -1,0 +1,3 @@
+#=== Bidsvision Dec 14, 2026
+bidsvision.com, 10453, DIRECT
+adform.com, 3447, RESELLER, 9f5210a2f0999e32
