@@ -1,4 +1,4 @@
-#=== YangoAds Oct 20, 2026
+#=== YangoAds Dec 14, 2026
 yango-ads.com, 100032860, DIRECT
 yango-ads.com, 100440221, DIRECT
 yango-ads.com, 10074451, DIRECT
@@ -187,6 +187,7 @@ yango-ads.com, 318193601, DIRECT
 yango-ads.com, 318365531, DIRECT
 yango-ads.com, 318588437, DIRECT
 yango-ads.com, 319094321, DIRECT
+yango-ads.com, 319655239, DIRECT
 yango-ads.com, 320543997, DIRECT
 yango-ads.com, 321387101, DIRECT
 yango-ads.com, 321982427, DIRECT
@@ -201,6 +202,7 @@ yango-ads.com, 325160803, DIRECT
 yango-ads.com, 325900551, DIRECT
 yango-ads.com, 326209243, DIRECT
 yango-ads.com, 326543363, DIRECT
+yango-ads.com, 326588491, DIRECT
 yango-ads.com, 326622877, DIRECT
 yango-ads.com, 32691543, DIRECT
 yango-ads.com, 327123643, DIRECT
@@ -2738,6 +2740,7 @@ yandex.com, 318193601, DIRECT
 yandex.com, 318365531, DIRECT
 yandex.com, 318588437, DIRECT
 yandex.com, 319094321, DIRECT
+yandex.com, 319655239, DIRECT
 yandex.com, 320543997, DIRECT
 yandex.com, 321387101, DIRECT
 yandex.com, 321982427, DIRECT
@@ -2752,6 +2755,7 @@ yandex.com, 325160803, DIRECT
 yandex.com, 325900551, DIRECT
 yandex.com, 326209243, DIRECT
 yandex.com, 326543363, DIRECT
+yandex.com, 326588491, DIRECT
 yandex.com, 326622877, DIRECT
 yandex.com, 32691543, DIRECT
 yandex.com, 327123643, DIRECT

@@ -1,4 +1,4 @@
-#=== Bigo Nov 26, 2026
+#=== Bigo Dec 14, 2026
 bigo.sg, 10374, DIRECT
 bigo.sg, tq08ir3ffk, DIRECT
 bigo.sg, tqbnqp3mfn, DIRECT
@@ -36,6 +36,7 @@ adgrid.io, 33342, RESELLER
 adingenious.com, 70392, RESELLER
 adingo.jp, 31595, RESELLER
 adingo.jp, 34490, RESELLER
+adingo.jp, 34964, RESELLER
 admanmedia.com, 2269, DIRECT
 admanmedia.com, 2286, DIRECT
 admanmedia.com, 2050, RESELLER
@@ -191,6 +192,7 @@ criteo.com, B-067384, RESELLER, 9fac4a4a87c2a44f
 criteo.com, B-074375, RESELLER, 9fac4a4a87c2a44f
 criteo.com, NC7LXT, RESELLER, 35d5010d7789b49d
 criteo.com, WS2D8N, RESELLER, 35d5010d7789b49d
+datacygnal.io, 15361540, RESELLER
 dauup.com, 34202, DIRECT, 4daba13e2b0dfd92
 dauup.com, 34109, RESELLER
 digitalbloom.it, AJxF6R130a9M6CaTvK, RESELLER
@@ -540,7 +542,10 @@ pubnative.net, 1017942, RESELLER, d641df8625486a7b
 pubnative.net, 1018308, RESELLER, d641df8625486a7b
 pubnative.net, 1018312, RESELLER, d641df8625486a7b
 pubnative.net, 1018435, RESELLER, d641df8625486a7b
+pubnative.net, 1018439, RESELLER, d641df8625486a7b
+pubx.ai, 135799867273079, RESELLER
 qntv.io, 72910251, DIRECT
+qntv.io, 72910907, RESELLER
 qortex.ai, 200807, RESELLER
 richaudience.com, 4AoWPWXbVu, RESELLER
 richaudience.com, aGixKCw4qJ, RESELLER
@@ -625,6 +630,7 @@ sharethrough.com, 4568, RESELLER, d53b998a7bd4ecd2
 sharethrough.com, 4618, RESELLER, d53b998a7bd4ecd2
 sharethrough.com, 5450, RESELLER, d53b998a7bd4ecd2
 sharethrough.com, 5EQ7ZF1q, RESELLER, d53b998a7bd4ecd2
+sharethrough.com, 6058, RESELLER, 060d053dcf45cbf3
 sharethrough.com, 6qlnf8SY, RESELLER, d53b998a7bd4ecd2
 sharethrough.com, Bc6D1WHS, RESELLER, d53b998a7bd4ecd2
 sharethrough.com, CZ4W8fhF, RESELLER, d53b998a7bd4ecd2
@@ -637,6 +643,7 @@ sharethrough.com, f0oQSO2J, RESELLER, d53b998a7bd4ecd2
 sharethrough.com, inExmllk, RESELLER, d53b998a7bd4ecd2
 sharethrough.com, koRtppYA, RESELLER, d53b998a7bd4ecd2
 sharethrough.com, veuioj8F, RESELLER, d53b998a7bd4ecd2
+shinka.io, 1000065, RESELLER
 smaato.com, 1100004890, RESELLER, 07bcf65f187117b4
 smaato.com, 1100047589, RESELLER, 07bcf65f187117b4
 smaato.com, 1100047713, RESELLER, 07bcf65f187117b4
@@ -648,10 +655,12 @@ smaato.com, 1100059282, RESELLER, 07bcf65f187117b4
 smaato.com, 1100059476, RESELLER, 07bcf65f187117b4
 smaato.com, 1100059548, RESELLER, 07bcf65f187117b4
 smaato.com, 1100059563, RESELLER, 07bcf65f187117b4
+smaato.com, 1100060389, RESELLER, 07bcf65f187117b4
 smaato.com, 1100060431, RESELLER, 07bcf65f187117b4
 smaato.com, 1100060469, RESELLER, 07bcf65f187117b4
 smaato.com, 1100060475, RESELLER, 07bcf65f187117b4
 smaato.com, 1100060477, RESELLER, 07bcf65f187117b4
+smaato.com, 1100060686, RESELLER, 07bcf65f187117b4
 smartadserver.com, 1247, RESELLER, 060d053dcf45cbf3
 smartadserver.com, 3160, RESELLER, 060d053dcf45cbf3
 smartadserver.com, 3262, RESELLER, 060d053dcf45cbf3
@@ -719,6 +728,7 @@ telaria.com, l58g7-7ga99, RESELLER, 1a4e959a1b50034a
 theappspark.com, 38135, RESELLER
 thebrave.io, 1234764, DIRECT, c25b2154543746ac
 thebrave.io, 1234765, RESELLER, c25b2154543746ac
+thegermanemedia.com, 1057, RESELLER
 themediagrid.com, 6XGFYQ, DIRECT, 35d5010d7789b49d
 themediagrid.com, 9FRCA5, DIRECT, 35d5010d7789b49d
 themediagrid.com, FWN84J, DIRECT, 35d5010d7789b49d
@@ -775,6 +785,8 @@ triplelift.com, 14865, RESELLER, 6c33edb13117fd86
 triplelift.com, 14867, RESELLER, 6c33edb13117fd86
 triplelift.com, 14919, RESELLER, 6c33edb13117fd86
 triplelift.com, 14923, RESELLER, 6c33edb13117fd86
+triplelift.com, 14928, RESELLER, 6c33edb13117fd86
+triplelift.com, 14928-EB, RESELLER, 6c33edb13117fd86
 triplelift.com, 6998, RESELLER, 6c33edb13117fd86
 triplelift.com, 7660, RESELLER, 6c33edb13117fd86
 triplelift.com, 8844, RESELLER, 6c33edb13117fd86

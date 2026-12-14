@@ -1,4 +1,4 @@
-#=== Netaddiction Nov 26, 2026
+#=== Netaddiction Dec 14, 2026
 netaddiction.it, 1108, DIRECT
 adagio.io, 1473, RESELLER
 adsmovil.com, JKHGrlkjds89, RESELLER
@@ -6,6 +6,7 @@ bidinfluence.com, 502631, RESELLER
 connectad.io, 459, RESELLER, 85ac85a30c93b3e5
 firstimpression.io, 5172, RESELLER, a960877e77e58dd6
 fliwe.com, 107, RESELLER
+gravite.net, a79fc2aa604c99a7df3a1695a7749d63, RESELLER, b3bb5a9415a362a1
 kodigital.io, KO100036, RESELLER
 lijit.com, 261548, RESELLER, fafdf38b16bf6b2b
 omgstudios.com, 301020261, RESELLER
